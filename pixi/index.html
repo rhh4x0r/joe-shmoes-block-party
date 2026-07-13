@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="theme-color" content="#0e0822" />
+    <title>Joe Shmoes: Block Party — Pixi Edition</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p>GPU-POWERED PIXI EDITION</p>
+          <h1>JOE SHMOES: <span>BLOCK PARTY</span></h1>
+        </div>
+        <a href="../index.html">PLAY ASCII EDITION</a>
+      </header>
+
+      <section id="game-wrap" class="game-wrap">
+        <div id="pixi-stage" aria-label="PixiJS game canvas"></div>
+
+        <div id="overlay" class="overlay">
+          <div class="panel">
+            <p id="overlay-kicker" class="kicker">CHOOSE YOUR GIANT JOE</p>
+            <h2 id="overlay-title">THE CITY LOOKS<br /><span>TOO COMFORTABLE.</span></h2>
+            <p id="overlay-copy">Demolish all three buildings before the clock hits zero. Punch, climb, dodge, and unleash your Joe's special.</p>
+
+            <div id="roster" class="roster">
+              <button class="joe-card selected" data-joe="bruiser" type="button">
+                <img src="../assets/joes/531.png" alt="Joe Shmoe 531" />
+                <strong>BRUISER</strong><small>HEAVY HITTER</small>
+              </button>
+              <button class="joe-card" data-joe="runner" type="button">
+                <img src="../assets/joes/111.png" alt="Joe Shmoe 111" />
+                <strong>RUNNER</strong><small>FAST CLIMBER</small>
+              </button>
+              <button class="joe-card" data-joe="king" type="button">
+                <img src="../assets/joes/2189.png" alt="Joe Shmoe 2189" />
+                <strong>THE KING</strong><small>ROYAL TANK</small>
+              </button>
+            </div>
+
+            <div class="actions">
+              <button id="play-button" class="play-button" type="button">WRECK THE BLOCK</button>
+              <button id="change-button" class="change-button hidden" type="button">CHANGE JOE</button>
+            </div>
+            <p class="controls-copy">WASD / ARROWS MOVE & CLIMB · SPACE JUMP · J PUNCH · K KICK · L SPECIAL</p>
+          </div>
+        </div>
+
+        <div class="touch-controls">
+          <div class="dpad">
+            <button data-key="w">▲</button><button data-key="a">◀</button><button data-key="s">▼</button><button data-key="d">▶</button>
+          </div>
+          <div class="touch-actions">
+            <button data-key=" ">JUMP</button><button data-key="j">HIT</button><button class="special" data-key="l">SPECIAL</button>
+          </div>
+        </div>
+      </section>
+
+      <footer><span>PIXIJS 8 · WEBGL / WEBGPU</span><span>P PAUSE · R RESTART</span></footer>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/pixi.js@8.12.0/dist/pixi.min.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>

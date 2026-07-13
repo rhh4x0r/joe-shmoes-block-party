@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#27134f" />
+    <title>Joe Shmoes: Block Party</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-kicker">NOT-SO-AVERAGE ARCADE</span>
+          <h1>JOE SHMOES: <em>BLOCK PARTY</em></h1>
+        </div>
+        <div class="top-actions">
+          <span id="best-score">BEST 000000</span>
+          <button id="sound-button" class="icon-button" type="button" aria-label="Toggle sound">SOUND ON</button>
+        </div>
+      </header>
+
+      <section class="game-frame">
+        <canvas id="game" width="1100" height="620" tabindex="0" aria-label="Joe Shmoes Block Party game"></canvas>
+
+        <div id="overlay" class="overlay">
+          <div class="panel">
+            <p id="overlay-kicker" class="eyebrow">PICK YOUR GIANT JOE</p>
+            <h2 id="overlay-title">IT'S TIME TO<br /><span>WRECK THE BLOCK.</span></h2>
+            <p id="overlay-copy">Smash all three buildings before time runs out. Watch the rooftops—the city is fighting back.</p>
+
+            <div id="character-select" class="character-select" role="radiogroup" aria-label="Choose a Joe">
+              <button class="character-card selected" type="button" data-character="bruiser" role="radio" aria-checked="true">
+                <img src="assets/joes/531.png" alt="Joe Shmoe 531" />
+                <span class="card-copy"><strong>BRUISER</strong><small>POWER ★★★ · SPEED ★</small></span>
+                <span class="badge">GROUND POUND</span>
+              </button>
+              <button class="character-card" type="button" data-character="runner" role="radio" aria-checked="false">
+                <img src="assets/joes/111.png" alt="Joe Shmoe 111" />
+                <span class="card-copy"><strong>RUNNER</strong><small>POWER ★ · SPEED ★★★</small></span>
+                <span class="badge">SHOULDER RUSH</span>
+              </button>
+              <button class="character-card" type="button" data-character="king" role="radio" aria-checked="false">
+                <img src="assets/joes/2189.png" alt="Joe Shmoe 2189" />
+                <span class="card-copy"><strong>THE KING</strong><small>POWER ★★ · TOUGH ★★★</small></span>
+                <span class="badge">ROYAL ROAR</span>
+              </button>
+            </div>
+
+            <div class="panel-actions">
+              <button id="start-button" class="primary-button" type="button">START RAMPAGE</button>
+              <button id="roster-button" class="secondary-button hidden" type="button">CHANGE JOE</button>
+            </div>
+            <p class="controls-line"><b>MOVE</b> WASD / ARROWS &nbsp; <b>J</b> PUNCH &nbsp; <b>K</b> KICK &nbsp; <b>L</b> SPECIAL</p>
+          </div>
+        </div>
+
+        <div class="touch-controls" aria-label="Touch controls">
+          <div class="touch-dpad">
+            <button data-key="w" aria-label="Climb up">▲</button>
+            <button data-key="a" aria-label="Move left">◀</button>
+            <button data-key="s" aria-label="Climb down">▼</button>
+            <button data-key="d" aria-label="Move right">▶</button>
+          </div>
+          <div class="touch-actions">
+            <button class="jump" data-key=" " aria-label="Jump">JUMP</button>
+            <button class="attack" data-key="j" aria-label="Attack">HIT</button>
+            <button class="special" data-key="l" aria-label="Special attack">SPECIAL</button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="statusbar">
+        <span><kbd>WASD</kbd> Move / climb</span>
+        <span><kbd>SPACE</kbd> Jump</span>
+        <span><kbd>J / K</kbd> Punch / kick</span>
+        <span><kbd>L</kbd> Special</span>
+        <span><kbd>P</kbd> Pause</span>
+        <span><kbd>R</kbd> Restart</span>
+        <span class="engine-credit">ASCILINE MODE 3 · 32K COLOR ASCII</span>
+      </footer>
+    </main>
+    <script src="asciline.js"></script>
+    <script src="joe-sprites.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>
